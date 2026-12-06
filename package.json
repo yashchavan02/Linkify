@@ -4,7 +4,7 @@
   "description": "URL shortening service built with Node.js, Express, and MongoDB",
   "main": "index.js",
   "engines": {
-    "node": "20.x",
+    "node": "26.x",
     "npm": ">=8.0.0"
   },
   "scripts": {
